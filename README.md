@@ -6,11 +6,12 @@
 
 I turn ambitious visions into technology people can rely on by bridging technical excellence with design thinking and a passion for delivering the best user experience.
 
-- 🏢 **Recently:** Full-Stack Engineer at **Epic Games** building internal business tooling
-- 🎯 **Experience:** 7+ years building scalable user-facing applications and internal tools
+- 🏢 **Recently:** Senior Software Engineer at **Epic Games** building internal business tooling for Fortnite and Epic Online Services
+- 🎮 **Previously:** Frontend Engineer at **AQUIRIS** — shipped web experiences for Horizon Chase 1 & 2, the Senna Forever expansion (Horizon Chase × Ayrton Senna), and Wonderbox: The Adventure Maker (Apple Arcade)
+- 🎯 **Experience:** 8 years building scalable user-facing applications and internal tools
 - 🎓 **Background:** Unique combination of engineering expertise + Master's in Design and Visual Culture
 - 🌍 **Remote:** Experienced collaborating with global teams across timezones
-- 🔍 **Currently:** Seeking Senior Frontend/Full-Stack opportunities with international teams
+- 🔍 **Currently:** Open to remote CLT opportunities with Brazilian and international companies
 
 ## 💻 Skills
 
