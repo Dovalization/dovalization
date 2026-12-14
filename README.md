@@ -1,47 +1,27 @@
-# Hi, I'm Guilherme Doval 👋
+# Hi, I'm Guilherme 👋
 
-**Senior Full-Stack Engineer | React/Next.js Expert | Design and User Experience**
+Senior full-stack product engineer based in Porto Alegre, Brazil. Master's in design, four years building tools at Epic Games, now doing contract work for selected clients, alongside my own products and research. Earlier, at Aquiris, I built the websites for its games, including Horizon Chase and Wonderbox: The Adventure Maker.
 
-## 🚀 About Me
+I care about the experience of the people who use what I build, and about clear, purposeful communication. In practice, that means interfaces that make complex systems understandable and easy to use, records of decisions that others can trace back, and code the next person can read, with consistent patterns, tests and well-defined boundaries between modules, regardless of whether a human or an agent wrote it.
 
-I turn ambitious visions into technology people can rely on by bridging technical excellence with design thinking and a passion for delivering the best user experience.
+## What I'm building
 
-- 🏢 **Recently:** Senior Software Engineer at **Epic Games** building internal business tooling for Fortnite and Epic Online Services
-- 🎮 **Previously:** Frontend Engineer at **AQUIRIS** — shipped web experiences for Horizon Chase 1 & 2, the Senna Forever expansion (Horizon Chase × Ayrton Senna), and Wonderbox: The Adventure Maker (Apple Arcade)
-- 🎯 **Experience:** 8 years building scalable user-facing applications and internal tools
-- 🎓 **Background:** Unique combination of engineering expertise + Master's in Design and Visual Culture
-- 🌍 **Remote:** Experienced collaborating with global teams across timezones
-- 🔍 **Currently:** Open to remote CLT opportunities with Brazilian and international companies
+- **[interpretant](https://github.com/dovalization/interpretant):** NLP research on how academic fields change what words mean, across 630,000+ abstracts. Predictions go into git before the evidence exists, and every miss is published.
+- **kzkt:** a system design tool. You build a system from blocks on a canvas, push traffic through it and see what saturates, queues or cascades, with real-time collaboration. PixiJS, WebSockets and Redis.
+- **axm:** an interactive mathematics platform with visualizations you can manipulate. Next.js, MDX, Mafs and KaTeX.
 
-## 💻 Skills
+## Stack
 
-**Frontend:**
-- **Languages:** TypeScript, JavaScript, HTML5, CSS3
-- **Frameworks:** React, Next.js
-- **Styling:** Tailwind CSS, CSS Modules, Styled Components
-- **Testing:** Vitest, Playwright, Jest, React Testing Library
+TypeScript · React · Next.js · Node.js · NestJS · Python · FastAPI · PostgreSQL · Redis · AWS · Terraform · LangGraph
 
-**Full-Stack:**
-- **Backend:** Node.js, NestJS, Express, GraphQL, REST APIs
-- **Databases:** PostgreSQL, Redis, MySQL
-- **Infrastructure:** Docker, GitHub Actions, CI/CD pipelines
-- **Observability:** OpenTelemetry, Grafana, monitoring & logging
+## Special interests
 
-**Design & UX:**
-- **Tools:** Figma, Adobe Creative Suite, Storybook
-- **Skills:** Design Systems, User Research, UX Auditing
+- **Communication:** how technology, science, media and culture shape what we know about the world and how we make sense of it.
+- **Philosophy:** logic, epistemology, and the philosophy of language and science, and how they relate to grammar, math and computation.
+- **Math and graphics:** geometry, visualization and rendering, and how math becomes something you can see and interact with.
 
-## 🌟 What Makes Me Different
+Open to remote senior full-stack and product engineering roles.
 
-What sets me apart is understanding that the experience of using a product matters as much as its technical efficiency. I don't just build what stakeholders ask for – I research what users actually need, then create solutions that work for both the business and the people using them.
+## Elsewhere
 
-## 🤝 Let's Connect
-
-- 🌐 **Portfolio:** [doval.dev](https://doval.dev)
-- 💼 **LinkedIn:** [linkedin.com/in/dovalization](https://linkedin.com/in/dovalization)
-- 📧 **Email:** [doval.guilherme94@gmail.com](mailto:doval.guilherme94@gmail.com)
-- 🇧🇷 **Location:** Porto Alegre, Brazil (open to remote opportunities globally)
-
----
-
-*"Building technology that teams don't just use, but rely on."*
+[Blog](https://www.doval.dev/en/blog) · [Portfolio](https://doval.dev) · [LinkedIn](https://linkedin.com/in/dovalization)
