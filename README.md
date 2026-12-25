@@ -7,7 +7,7 @@ I care about the experience of the people who use what I build, and about clear,
 ## What I'm building
 
 - **[interpretant](https://github.com/dovalization/interpretant):** NLP research on how academic fields change what words mean, across 630,000+ abstracts. Predictions go into git before the evidence exists, and every miss is published.
-- **kzkt:** a system design tool. You build a system from blocks on a canvas, push traffic through it and see what saturates, queues or cascades, with real-time collaboration. PixiJS, WebSockets and Redis.
+- **[kzkt](https://github.com/dovalization/kzkt):** a system design tool. You build a system from blocks on a canvas, push traffic through it and see what saturates, queues or cascades, with real-time collaboration. PixiJS, WebSockets and Redis.
 - **axm:** an interactive mathematics platform with visualizations you can manipulate. Next.js, MDX, Mafs and KaTeX.
 
 ## Stack
